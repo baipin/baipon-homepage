@@ -4,11 +4,11 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
     <title>项目 - 百品</title>
-    
+
     <link rel="stylesheet" href="https://unpkg.com/mdui@2.0.3/mdui.css">
     <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
     <script src="https://unpkg.com/mdui@2.0.3/mdui.global.js"></script>
-    
+
     <style>
         :root {
             --nav-height: 64px;
@@ -104,20 +104,20 @@
                 /* 禁用状态的卡片样式 */
         .card-disabled {
             /* 核心：禁止一切鼠标操作（点击、悬停、跳转） */
-            pointer-events: none; 
-            
+            pointer-events: none;
+
             /* 视觉：变黑/变灰 */
-            filter: grayscale(1) brightness(0.6); 
+            filter: grayscale(1) brightness(0.6);
             opacity: 0.6;
-            
+
             /* 可选：改变光标形状（虽然被 pointer-events 拦截了，但作为保险） */
             cursor: not-allowed;
-            
+
             /* 移除悬停时的位移效果 */
             transform: none !important;
             box-shadow: none !important;
         }
-        
+
         /* 如果是黑夜模式，可能需要更暗一点 */
         .mdui-theme-dark .card-disabled {
             filter: grayscale(1) brightness(0.3);
@@ -144,37 +144,62 @@
         .mobile-menu-btn { display: none; }
         footer { padding: 40px; text-align: center; color: #777; }
     </style>
+<meta name="description" content="探索百品正在运行和曾经制作的项目">
+    <link rel="canonical" href="https://baipon.com/projects.html">
+    <link rel="alternate" hreflang="zh-CN" href="https://baipon.com/projects.html">
+    <link rel="alternate" hreflang="en" href="https://baipon.com/en/projects.html">
+    <link rel="alternate" hreflang="zh-TW" href="https://baipon.com/zh-TW/projects.html">
+    <link rel="alternate" hreflang="zh-HK" href="https://baipon.com/yue-HK/projects.html">
+    <link rel="alternate" hreflang="id" href="https://baipon.com/id/projects.html">
+    <link rel="alternate" hreflang="ja" href="https://baipon.com/ja/projects.html">
+    <link rel="alternate" hreflang="ko" href="https://baipon.com/ko/projects.html">
+    <link rel="alternate" hreflang="x-default" href="https://baipon.com/projects.html">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="项目 - 百品">
+    <meta property="og:description" content="探索百品正在运行和曾经制作的项目">
+    <meta property="og:url" content="https://baipon.com/projects.html">
+    <meta property="og:image" content="https://baipon.com/home.jpg">
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"CollectionPage","name":"项目 - 百品","description":"探索百品正在运行和曾经制作的项目","url":"https://baipon.com/projects.html","inLanguage":"zh-CN","mainEntity":{"@type":"ItemList","itemListElement":[{"@type":"ListItem","position":1,"item":{"@type":"WebSite","name":"百品博客","description":"站长的个人博客。","url":"https://baipin.pw"}},{"@type":"ListItem","position":2,"item":{"@type":"WebSite","name":"百品导航","description":"简洁的客制化上网首页。包含RSS订阅、自定义书签、自定义搜索引擎、自定义背景、夜间模式。同时支持导入导出所有自定义设置。","url":"https://123.baipon.com"}},{"@type":"ListItem","position":3,"item":{"@type":"WebSite","name":"百品电台","description":"轻量化在线客制化电台，支持批量导入电台源。","url":"https://radio.baipon.com"}},{"@type":"ListItem","position":4,"item":{"@type":"WebSite","name":"全球大学申请要求聚合","description":"根据各大排名综合的全球各大学的申请要求列表，支持以排名、学科排名、入学要求等检索。","url":"https://ulist.baipon.com"}},{"@type":"ListItem","position":5,"item":{"@type":"WebSite","name":"知识花园","description":"使用AI Agent自动整理日常想法及知识点，生成思维导图和PPT。","url":"https://kg.baipon.com"}},{"@type":"ListItem","position":6,"item":{"@type":"WebSite","name":"都市天际线2 模组","description":"由我制作的都市天际线2的模组。","url":"https://mods.paradoxplaza.com/authors/baipin"}}]}}</script>
+    <link rel="stylesheet" href="/language-picker.css">
 </head>
 <body class="mdui-theme-auto" data-page="projects">
 
     <mdui-navigation-drawer id="drawer" placement="right" close-on-overlay-click>
         <div style="padding: 24px;"><h2 style="margin:0; font-weight:900;" data-i18n="menu">菜单</h2></div>
         <mdui-list id="drawer-list">
-            <mdui-list-item icon="home" href="/index.html" data-i18n="nav_home">首页</mdui-list-item>
+            <mdui-list-item icon="home" href="/" data-i18n="nav_home">首页</mdui-list-item>
             <mdui-list-item icon="auto_stories" href="https://baipin.pw" data-i18n="nav_blog">博客</mdui-list-item>
-            <mdui-list-item icon="terminal" href="projects.html" data-i18n="nav_projects">项目</mdui-list-item>
+            <mdui-list-item icon="terminal" href="/projects.html" data-i18n="nav_projects">项目</mdui-list-item>
             <mdui-list-item icon="account_circle" href="https://baipin.pw/about" data-i18n="nav_about">关于</mdui-list-item>
         </mdui-list>
     </mdui-navigation-drawer>
 
     <header class="custom-app-bar">
-        <img src="/logo.png" alt="Logo" class="nav-logo" onclick="window.location.href='/index.html'">
-        
+        <img src="/logo.png" alt="Logo" class="nav-logo" onclick="window.location.href='/'">
+
         <div class="nav-links-container">
-            <mdui-button variant="text" href="/index.html"><mdui-icon slot="icon" name="home"></mdui-icon><span data-i18n="nav_home">首页</span></mdui-button>
+            <mdui-button variant="text" href="/"><mdui-icon slot="icon" name="home"></mdui-icon><span data-i18n="nav_home">首页</span></mdui-button>
             <mdui-button variant="text" href="https://baipin.pw"><mdui-icon slot="icon" name="auto_stories"></mdui-icon><span data-i18n="nav_blog">博客</span></mdui-button>
-            <mdui-button variant="text" href="projects.html"><mdui-icon slot="icon" name="terminal"></mdui-icon><span data-i18n="nav_projects">项目</span></mdui-button>
+            <mdui-button variant="text" href="/projects.html"><mdui-icon slot="icon" name="terminal"></mdui-icon><span data-i18n="nav_projects">项目</span></mdui-button>
             <mdui-button variant="text" href="https://baipin.pw/about"><mdui-icon slot="icon" name="account_circle"></mdui-icon><span data-i18n="nav_about">关于</span></mdui-button>
         </div>
 
         <div style="flex-grow: 1"></div>
-        
-        <mdui-button-icon id="theme-toggle" icon="light_mode" data-i18n-label="theme"></mdui-button-icon>
-        <mdui-dropdown id="language-dropdown" placement="bottom-end">
-            <mdui-button-icon slot="trigger" icon="translate" id="lang-btn" data-i18n-label="language" aria-label="选择语言"></mdui-button-icon>
-            <mdui-menu id="language-menu" selects="single" style="max-height: min(70vh, 420px); overflow-y: auto;"></mdui-menu>
-        </mdui-dropdown>
-        <mdui-button-icon icon="menu" data-i18n-label="menu" class="mobile-menu-btn" onclick="document.getElementById('drawer').open = true"></mdui-button-icon>
+
+        <mdui-button-icon id="theme-toggle" icon="light_mode" data-i18n-label="theme" title="切换主题" aria-label="切换主题"></mdui-button-icon>
+        <details class="language-picker">
+            <summary aria-label="选择语言" title="选择语言"><mdui-icon name="translate"></mdui-icon></summary>
+            <nav class="language-options" aria-label="选择语言">
+                <a href="/projects.html" lang="zh-CN" hreflang="zh-CN" aria-current="page">简体中文</a>
+                <a href="/en/projects.html" lang="en" hreflang="en">English</a>
+                <a href="/zh-TW/projects.html" lang="zh-TW" hreflang="zh-TW">繁體中文-國語</a>
+                <a href="/yue-HK/projects.html" lang="yue-HK" hreflang="zh-HK">繁體中文-廣東話</a>
+                <a href="/id/projects.html" lang="id" hreflang="id">Bahasa Indonesia</a>
+                <a href="/ja/projects.html" lang="ja" hreflang="ja">日本語</a>
+                <a href="/ko/projects.html" lang="ko" hreflang="ko">한국어</a>
+            </nav>
+        </details>
+        <mdui-button-icon icon="menu" data-i18n-label="menu" class="mobile-menu-btn" onclick="document.getElementById('drawer').open = true" title="菜单" aria-label="菜单"></mdui-button-icon>
     </header>
 
     <div class="project-container">
@@ -188,7 +213,7 @@
                     <p data-i18n="p1_desc">站长的个人博客。</p>
                 </div>
             </a>
-            
+
             <a href="https://123.baipon.com" class="project-link-item">
                 <div class="project-icon"><mdui-icon name="assistant_navigation"></mdui-icon></div>
                 <div class="project-text">
@@ -221,7 +246,7 @@
                 </div>
             </a>
 
-             <a href="https://mods.paradoxplaza.com/authors/baipin" class="project-link-item">
+            <a href="https://mods.paradoxplaza.com/authors/baipin" class="project-link-item">
                 <div class="project-icon"><mdui-icon name="add_to_photos"></mdui-icon></div>
                 <div class="project-text">
                     <h4 data-i18n="p8_title">都市天际线2 模组</h4>
@@ -229,27 +254,29 @@
                 </div>
             </a>
 
-           <a href="https://bbs.baipin.pw" class="project-link-item card-disabled">
-                <div class="project-icon" style="background: #444;"><mdui-icon name="forum"></mdui-icon></div>
+            <div aria-disabled="true" class="project-link-item card-disabled">
+                <div class="project-icon"><mdui-icon name="forum"></mdui-icon></div>
                 <div class="project-text">
-                    <h4 style="color: #888;" data-i18n="p5_title">百品论坛</h4>
-                <p data-i18n="p5_desc">该项目已于2018年停止。</p>
-                    </div>
-</a>
-           <a href="https://tv.baipin.pw" class="project-link-item card-disabled">
-                <div class="project-icon" style="background: #444;"><mdui-icon name="live_tv"></mdui-icon></div>
+                    <h4 data-i18n="p5_title">百品论坛</h4>
+                    <p data-i18n="p5_desc">该项目已于2018年停止。</p>
+                </div>
+            </div>
+
+            <div aria-disabled="true" class="project-link-item card-disabled">
+                <div class="project-icon"><mdui-icon name="live_tv"></mdui-icon></div>
                 <div class="project-text">
-                    <h4 style="color: #888;" data-i18n="p6_title">百品网络电视</h4>
-                <p data-i18n="p6_desc">该项目已于2026年4月21日正式停止。</p>
-                    </div>
-</a>
-            <a href="javascript:void(0);" class="project-link-item card-disabled">
-                <div class="project-icon" style="background: #444;"><mdui-icon name="live_tv"></mdui-icon></div>
+                    <h4 data-i18n="p6_title">百品网络电视</h4>
+                    <p data-i18n="p6_desc">该项目已于2026年4月21日正式停止。</p>
+                </div>
+            </div>
+
+            <div aria-disabled="true" class="project-link-item card-disabled">
+                <div class="project-icon"><mdui-icon name="sports_esports"></mdui-icon></div>
                 <div class="project-text">
-                    <h4 style="color: #888;" data-i18n="p7_title">百品MC助手</h4>
-                <p data-i18n="p7_desc">我的世界（Minecraft）资讯站，该项目已于2018年终止。</p>
-                    </div>
-</a>
+                    <h4 data-i18n="p7_title">百品MC助手</h4>
+                    <p data-i18n="p7_desc">我的世界（Minecraft）资讯站，该项目已于2018年终止。</p>
+                </div>
+            </div>
         </main>
     </div>
 
@@ -257,7 +284,6 @@
         <p>&copy; 2026 BAIPIN.PW</p>
     </footer>
 
-    <script src="i18n.js"></script>
     <script>
         const themeToggle = document.getElementById('theme-toggle');
         const html = document.documentElement;
@@ -265,7 +291,7 @@
 
         // --- 主题逻辑 ---
         function updateIcon() {
-            const isDark = html.classList.contains('mdui-theme-dark') || 
+            const isDark = html.classList.contains('mdui-theme-dark') ||
                           (html.classList.contains('mdui-theme-auto') && window.matchMedia('(prefers-color-scheme: dark)').matches);
             themeToggle.icon = isDark ? 'dark_mode' : 'light_mode';
         }
@@ -277,7 +303,7 @@
         }
 
         themeToggle.addEventListener('click', () => {
-            const isCurrentlyDark = html.classList.contains('mdui-theme-dark') || 
+            const isCurrentlyDark = html.classList.contains('mdui-theme-dark') ||
                                    (html.classList.contains('mdui-theme-auto') && window.matchMedia('(prefers-color-scheme: dark)').matches);
             const nextTheme = isCurrentlyDark ? 'light' : 'dark';
             applyTheme(nextTheme);

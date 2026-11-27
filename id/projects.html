@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Proyek - Baipin</title>
+
+    <link rel="stylesheet" href="https://unpkg.com/mdui@2.0.3/mdui.css">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+    <script src="https://unpkg.com/mdui@2.0.3/mdui.global.js"></script>
+
+    <style>
+        :root {
+            --nav-height: 64px;
+            --content-max-width: 1200px;
+        }
+
+        /* --- 1. 全局背景逻辑 (修复初次进入透明问题) --- */
+        html {
+            /* 使用 MDUI 变量作为底色，确保初次加载非透明 */
+            background-color: rgb(var(--mdui-color-background));
+            transition: background-color 0.3s;
+        }
+
+        body {
+            margin: 0; padding: 0;
+            width: 100%; overflow-x: hidden;
+            font-family: "Product Sans", system-ui, -apple-system, sans-serif;
+            background-color: transparent !important;
+            padding-top: var(--nav-height);
+        }
+
+        body::before {
+            content: "";
+            position: fixed;
+            top: 0; left: 0; width: 100%; height: 100%;
+            background: url('/home.jpg') center/cover no-repeat;
+            z-index: -1;
+            transition: filter 0.5s ease;
+        }
+        /* 自动/手动深色模式下的背景压暗 */
+        .mdui-theme-dark body::before { filter: brightness(0.5); }
+        @media (prefers-color-scheme: dark) {
+            .mdui-theme-auto body::before { filter: brightness(0.5); }
+        }
+
+        /* --- 2. 导航栏 (保持与 Index 一致) --- */
+        .custom-app-bar {
+            height: var(--nav-height) !important;
+            background-color: rgba(var(--mdui-color-surface-container), 0.85) !important;
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border-bottom: 1px solid rgba(var(--mdui-color-outline-variant), 0.2);
+            padding: 0 5%;
+            display: flex; align-items: center;
+            position: fixed; top: 0; left: 0; right: 0;
+            z-index: 1000;
+            box-sizing: border-box;
+            transition: all 0.3s;
+            color: rgb(var(--mdui-color-on-surface));
+        }
+
+        .nav-logo { height: 28px; width: auto; cursor: pointer; flex-shrink: 0; }
+        .nav-links-container { margin-left: 20px; display: flex; gap: 4px; }
+
+        /* --- 3. 内容容器 --- */
+        .project-container {
+            max-width: 800px; /* 链接列表页建议窄一点，视觉更集中 */
+            margin: 60px auto 80px;
+            padding: 0 20px;
+            position: relative;
+            z-index: 30;
+        }
+
+        .main-card {
+            /* 核心：使用变量确保初次进入有颜色 */
+            background-color: rgb(var(--mdui-color-surface-container)) !important;
+            color: rgb(var(--mdui-color-on-surface));
+            border-radius: 28px;
+            padding: 40px;
+            box-shadow: 0 20px 50px rgba(0,0,0,0.1);
+            transition: background 0.3s;
+        }
+
+        /* --- 4. 项目链接卡片 --- */
+        .project-link-item {
+            display: flex;
+            align-items: center;
+            padding: 20px;
+            margin-bottom: 16px;
+            border-radius: 16px;
+            text-decoration: none;
+            color: inherit;
+            background: rgba(var(--mdui-color-secondary-container), 0.2);
+            border: 1px solid rgba(var(--mdui-color-outline), 0.05);
+            transition: all 0.3s ease;
+        }
+
+        .project-link-item:hover {
+            background: rgba(var(--mdui-color-secondary-container), 0.5);
+            transform: translateY(-3px);
+        }
+
+                /* 禁用状态的卡片样式 */
+        .card-disabled {
+            /* 核心：禁止一切鼠标操作（点击、悬停、跳转） */
+            pointer-events: none;
+
+            /* 视觉：变黑/变灰 */
+            filter: grayscale(1) brightness(0.6);
+            opacity: 0.6;
+
+            /* 可选：改变光标形状（虽然被 pointer-events 拦截了，但作为保险） */
+            cursor: not-allowed;
+
+            /* 移除悬停时的位移效果 */
+            transform: none !important;
+            box-shadow: none !important;
+        }
+
+        /* 如果是黑夜模式，可能需要更暗一点 */
+        .mdui-theme-dark .card-disabled {
+            filter: grayscale(1) brightness(0.3);
+        }
+
+        .project-icon {
+            width: 48px; height: 48px;
+            border-radius: 12px;
+            background: rgb(var(--mdui-color-primary));
+            color: rgb(var(--mdui-color-on-primary));
+            display: flex; align-items: center; justify-content: center;
+            margin-right: 20px; flex-shrink: 0;
+        }
+
+        .project-text h4 { margin: 0; font-size: 1.1rem; font-weight: 700; }
+        .project-text p { margin: 4px 0 0; font-size: 0.85rem; opacity: 0.7; }
+
+        /* 移动端适配 */
+        @media (max-width: 900px) {
+            .nav-links-container { display: none; }
+            .mobile-menu-btn { display: inline-flex !important; }
+            .main-card { padding: 24px; }
+        }
+        .mobile-menu-btn { display: none; }
+        footer { padding: 40px; text-align: center; color: #777; }
+    </style>
+<meta name="description" content="Jelajahi proyek Baipin yang aktif maupun terdahulu">
+    <link rel="canonical" href="https://baipon.com/id/projects.html">
+    <link rel="alternate" hreflang="zh-CN" href="https://baipon.com/projects.html">
+    <link rel="alternate" hreflang="en" href="https://baipon.com/en/projects.html">
+    <link rel="alternate" hreflang="zh-TW" href="https://baipon.com/zh-TW/projects.html">
+    <link rel="alternate" hreflang="zh-HK" href="https://baipon.com/yue-HK/projects.html">
+    <link rel="alternate" hreflang="id" href="https://baipon.com/id/projects.html">
+    <link rel="alternate" hreflang="ja" href="https://baipon.com/ja/projects.html">
+    <link rel="alternate" hreflang="ko" href="https://baipon.com/ko/projects.html">
+    <link rel="alternate" hreflang="x-default" href="https://baipon.com/projects.html">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Proyek - Baipin">
+    <meta property="og:description" content="Jelajahi proyek Baipin yang aktif maupun terdahulu">
+    <meta property="og:url" content="https://baipon.com/id/projects.html">
+    <meta property="og:image" content="https://baipon.com/home.jpg">
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"CollectionPage","name":"Proyek - Baipin","description":"Jelajahi proyek Baipin yang aktif maupun terdahulu","url":"https://baipon.com/id/projects.html","inLanguage":"id","mainEntity":{"@type":"ItemList","itemListElement":[{"@type":"ListItem","position":1,"item":{"@type":"WebSite","name":"Blog Baipin","description":"Blog pribadi pemilik situs.","url":"https://baipin.pw"}},{"@type":"ListItem","position":2,"item":{"@type":"WebSite","name":"Navigasi Baipin","description":"Halaman beranda yang dapat disesuaikan dengan RSS, markah, mesin pencari, latar belakang, dan mode gelap. Mendukung impor dan ekspor semua pengaturan.","url":"https://123.baipon.com"}},{"@type":"ListItem","position":3,"item":{"@type":"WebSite","name":"Radio Baipin","description":"Radio daring ringan yang dapat disesuaikan, mendukung impor sumber stasiun secara massal.","url":"https://radio.baipon.com"}},{"@type":"ListItem","position":4,"item":{"@type":"WebSite","name":"Daftar Persyaratan Pendaftaran Universitas Global","description":"Daftar persyaratan pendaftaran universitas di seluruh dunia yang dihimpun dari berbagai pemeringkatan, dengan pencarian berdasarkan peringkat keseluruhan, peringkat bidang studi, persyaratan masuk, dan lainnya.","url":"https://ulist.baipon.com"}},{"@type":"ListItem","position":5,"item":{"@type":"WebSite","name":"Kebun Pengetahuan","description":"Menggunakan agen AI untuk menata ide dan pengetahuan sehari-hari secara otomatis serta membuat peta pikiran dan presentasi.","url":"https://kg.baipon.com"}},{"@type":"ListItem","position":6,"item":{"@type":"WebSite","name":"Mod Cities: Skylines II","description":"Mod Cities: Skylines II buatan saya.","url":"https://mods.paradoxplaza.com/authors/baipin"}}]}}</script>
+    <link rel="stylesheet" href="/language-picker.css">
+</head>
+<body class="mdui-theme-auto" data-page="projects">
+
+    <mdui-navigation-drawer id="drawer" placement="right" close-on-overlay-click>
+        <div style="padding: 24px;"><h2 style="margin:0; font-weight:900;" data-i18n="menu">Menu</h2></div>
+        <mdui-list id="drawer-list">
+            <mdui-list-item icon="home" href="/id/" data-i18n="nav_home">Beranda</mdui-list-item>
+            <mdui-list-item icon="auto_stories" href="https://baipin.pw" data-i18n="nav_blog">Blog</mdui-list-item>
+            <mdui-list-item icon="terminal" href="/id/projects.html" data-i18n="nav_projects">Proyek</mdui-list-item>
+            <mdui-list-item icon="account_circle" href="https://baipin.pw/about" data-i18n="nav_about">Tentang</mdui-list-item>
+        </mdui-list>
+    </mdui-navigation-drawer>
+
+    <header class="custom-app-bar">
+        <img src="/logo.png" alt="Logo" class="nav-logo" onclick="window.location.href='/id/'">
+
+        <div class="nav-links-container">
+            <mdui-button variant="text" href="/id/"><mdui-icon slot="icon" name="home"></mdui-icon><span data-i18n="nav_home">Beranda</span></mdui-button>
+            <mdui-button variant="text" href="https://baipin.pw"><mdui-icon slot="icon" name="auto_stories"></mdui-icon><span data-i18n="nav_blog">Blog</span></mdui-button>
+            <mdui-button variant="text" href="/id/projects.html"><mdui-icon slot="icon" name="terminal"></mdui-icon><span data-i18n="nav_projects">Proyek</span></mdui-button>
+            <mdui-button variant="text" href="https://baipin.pw/about"><mdui-icon slot="icon" name="account_circle"></mdui-icon><span data-i18n="nav_about">Tentang</span></mdui-button>
+        </div>
+
+        <div style="flex-grow: 1"></div>
+
+        <mdui-button-icon id="theme-toggle" icon="light_mode" data-i18n-label="theme" title="Ganti tema" aria-label="Ganti tema"></mdui-button-icon>
+        <details class="language-picker">
+            <summary aria-label="Pilih bahasa" title="Pilih bahasa"><mdui-icon name="translate"></mdui-icon></summary>
+            <nav class="language-options" aria-label="Pilih bahasa">
+                <a href="/projects.html" lang="zh-CN" hreflang="zh-CN">简体中文</a>
+                <a href="/en/projects.html" lang="en" hreflang="en">English</a>
+                <a href="/zh-TW/projects.html" lang="zh-TW" hreflang="zh-TW">繁體中文-國語</a>
+                <a href="/yue-HK/projects.html" lang="yue-HK" hreflang="zh-HK">繁體中文-廣東話</a>
+                <a href="/id/projects.html" lang="id" hreflang="id" aria-current="page">Bahasa Indonesia</a>
+                <a href="/ja/projects.html" lang="ja" hreflang="ja">日本語</a>
+                <a href="/ko/projects.html" lang="ko" hreflang="ko">한국어</a>
+            </nav>
+        </details>
+        <mdui-button-icon icon="menu" data-i18n-label="menu" class="mobile-menu-btn" onclick="document.getElementById('drawer').open = true" title="Menu" aria-label="Menu"></mdui-button-icon>
+    </header>
+
+    <div class="project-container">
+        <main class="main-card">
+            <h2 style="margin-top:0; font-weight:900;" data-i18n="nav_projects">Proyek</h2>
+
+            <a href="https://baipin.pw" class="project-link-item">
+                <div class="project-icon"><mdui-icon name="book_ribbon"></mdui-icon></div>
+                <div class="project-text">
+                    <h4 data-i18n="p1_title">Blog Baipin</h4>
+                    <p data-i18n="p1_desc">Blog pribadi pemilik situs.</p>
+                </div>
+            </a>
+
+            <a href="https://123.baipon.com" class="project-link-item">
+                <div class="project-icon"><mdui-icon name="assistant_navigation"></mdui-icon></div>
+                <div class="project-text">
+                    <h4 data-i18n="p2_title">Navigasi Baipin</h4>
+                    <p data-i18n="p2_desc">Halaman beranda yang dapat disesuaikan dengan RSS, markah, mesin pencari, latar belakang, dan mode gelap. Mendukung impor dan ekspor semua pengaturan.</p>
+                </div>
+            </a>
+
+            <a href="https://radio.baipon.com" class="project-link-item">
+                <div class="project-icon"><mdui-icon name="radio"></mdui-icon></div>
+                <div class="project-text">
+                    <h4 data-i18n="p3_title">Radio Baipin</h4>
+                    <p data-i18n="p3_desc">Radio daring ringan yang dapat disesuaikan, mendukung impor sumber stasiun secara massal.</p>
+                </div>
+            </a>
+
+            <a href="https://ulist.baipon.com" class="project-link-item">
+                <div class="project-icon"><mdui-icon name="list"></mdui-icon></div>
+                <div class="project-text">
+                    <h4 data-i18n="p9_title">Daftar Persyaratan Pendaftaran Universitas Global</h4>
+                    <p data-i18n="p9_desc">Daftar persyaratan pendaftaran universitas di seluruh dunia yang dihimpun dari berbagai pemeringkatan, dengan pencarian berdasarkan peringkat keseluruhan, peringkat bidang studi, persyaratan masuk, dan lainnya.</p>
+                </div>
+            </a>
+
+            <a href="https://kg.baipon.com" class="project-link-item">
+                <div class="project-icon"><mdui-icon name="local_florist"></mdui-icon></div>
+                <div class="project-text">
+                    <h4 data-i18n="p4_title">Kebun Pengetahuan</h4>
+                    <p data-i18n="p4_desc">Menggunakan agen AI untuk menata ide dan pengetahuan sehari-hari secara otomatis serta membuat peta pikiran dan presentasi.</p>
+                </div>
+            </a>
+
+            <a href="https://mods.paradoxplaza.com/authors/baipin" class="project-link-item">
+                <div class="project-icon"><mdui-icon name="add_to_photos"></mdui-icon></div>
+                <div class="project-text">
+                    <h4 data-i18n="p8_title">Mod Cities: Skylines II</h4>
+                    <p data-i18n="p8_desc">Mod Cities: Skylines II buatan saya.</p>
+                </div>
+            </a>
+
+            <div aria-disabled="true" class="project-link-item card-disabled">
+                <div class="project-icon"><mdui-icon name="forum"></mdui-icon></div>
+                <div class="project-text">
+                    <h4 data-i18n="p5_title">Forum Baipin</h4>
+                    <p data-i18n="p5_desc">Proyek ini dihentikan pada tahun 2018.</p>
+                </div>
+            </div>
+
+            <div aria-disabled="true" class="project-link-item card-disabled">
+                <div class="project-icon"><mdui-icon name="live_tv"></mdui-icon></div>
+                <div class="project-text">
+                    <h4 data-i18n="p6_title">TV Web Baipin</h4>
+                    <p data-i18n="p6_desc">Proyek ini resmi dihentikan pada 21 April 2026.</p>
+                </div>
+            </div>
+
+            <div aria-disabled="true" class="project-link-item card-disabled">
+                <div class="project-icon"><mdui-icon name="sports_esports"></mdui-icon></div>
+                <div class="project-text">
+                    <h4 data-i18n="p7_title">Asisten MC Baipin</h4>
+                    <p data-i18n="p7_desc">Situs informasi Minecraft yang dihentikan pada tahun 2018.</p>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 BAIPIN.PW</p>
+    </footer>
+
+    <script>
+        const themeToggle = document.getElementById('theme-toggle');
+        const html = document.documentElement;
+        const drawer = document.getElementById('drawer');
+
+        // --- 主题逻辑 ---
+        function updateIcon() {
+            const isDark = html.classList.contains('mdui-theme-dark') ||
+                          (html.classList.contains('mdui-theme-auto') && window.matchMedia('(prefers-color-scheme: dark)').matches);
+            themeToggle.icon = isDark ? 'dark_mode' : 'light_mode';
+        }
+
+        function applyTheme(theme) {
+            html.classList.remove('mdui-theme-light', 'mdui-theme-dark', 'mdui-theme-auto');
+            html.classList.add(`mdui-theme-${theme}`);
+            updateIcon();
+        }
+
+        themeToggle.addEventListener('click', () => {
+            const isCurrentlyDark = html.classList.contains('mdui-theme-dark') ||
+                                   (html.classList.contains('mdui-theme-auto') && window.matchMedia('(prefers-color-scheme: dark)').matches);
+            const nextTheme = isCurrentlyDark ? 'light' : 'dark';
+            applyTheme(nextTheme);
+            localStorage.setItem('theme', nextTheme);
+        });
+
+        // 初始化
+        document.getElementById('drawer-list').addEventListener('click', () => { drawer.open = false; });
+        const savedTheme = localStorage.getItem('theme') || 'auto';
+        applyTheme(savedTheme);
+    </script>
+</body>
+</html>

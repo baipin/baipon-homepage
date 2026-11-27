@@ -79,7 +79,7 @@
 
         /* 重点：白天模式下的图标与文字颜色变量覆盖 */
         .mdui-theme-light .custom-app-bar {
-            --mdui-color-on-surface: 0, 0, 0; 
+            --mdui-color-on-surface: 0, 0, 0;
             --mdui-color-on-surface-variant: 0, 0, 0;
             --mdui-color-primary: 0, 0, 0;
             color: rgba(0, 0, 0, 0.9);
@@ -108,7 +108,7 @@
             border: 1px solid rgba(255, 255, 255, 0.15);
             border-radius: 20px;
             padding: 24px 32px;
-            margin-bottom: 130px; 
+            margin-bottom: 130px;
             width: calc(100% - 40px);
             max-width: var(--content-max-width);
             display: flex; align-items: center; justify-content: space-between;
@@ -281,7 +281,7 @@
             z-index: 30;
             display: grid;
             grid-template-columns: 1fr 350px;
-            gap: 32px; 
+            gap: 32px;
             width: calc(100% - 40px);
             box-sizing: border-box;
         }
@@ -310,8 +310,8 @@
         .sidebar-card { padding: 40px 24px; border-radius: 24px; text-align: center; height: fit-content; }
 
         .rss-item {
-            display: block; padding: 16px; border-radius: 12px; 
-            background: rgba(128,128,128,0.05); border: 1px solid rgba(128,128,128,0.1); 
+            display: block; padding: 16px; border-radius: 12px;
+            background: rgba(128,128,128,0.05); border: 1px solid rgba(128,128,128,0.1);
             margin-bottom: 12px; transition: all 0.3s; text-decoration: none; color: inherit;
         }
 
@@ -410,6 +410,23 @@
             color: #ffffff !important;
         }
     </style>
+<meta name="description" content="欢迎造访百品入口网站。">
+    <link rel="canonical" href="https://baipon.com/">
+    <link rel="alternate" hreflang="zh-CN" href="https://baipon.com/">
+    <link rel="alternate" hreflang="en" href="https://baipon.com/en/">
+    <link rel="alternate" hreflang="zh-TW" href="https://baipon.com/zh-TW/">
+    <link rel="alternate" hreflang="zh-HK" href="https://baipon.com/yue-HK/">
+    <link rel="alternate" hreflang="id" href="https://baipon.com/id/">
+    <link rel="alternate" hreflang="ja" href="https://baipon.com/ja/">
+    <link rel="alternate" hreflang="ko" href="https://baipon.com/ko/">
+    <link rel="alternate" hreflang="x-default" href="https://baipon.com/">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="百品 - 入口网站">
+    <meta property="og:description" content="欢迎造访百品入口网站。">
+    <meta property="og:url" content="https://baipon.com/">
+    <meta property="og:image" content="https://baipon.com/home.jpg">
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"CollectionPage","name":"百品 - 入口网站","description":"欢迎造访百品入口网站。","url":"https://baipon.com/","inLanguage":"zh-CN","mainEntity":{"@type":"ItemList","itemListElement":[{"@type":"ListItem","position":1,"item":{"@type":"WebSite","name":"百品博客","description":"站长的个人博客。","url":"https://baipin.pw"}},{"@type":"ListItem","position":2,"item":{"@type":"WebSite","name":"百品导航","description":"简洁的客制化上网首页。包含RSS订阅、自定义书签、自定义搜索引擎、自定义背景、夜间模式。同时支持导入导出所有自定义设置。","url":"https://123.baipon.com"}},{"@type":"ListItem","position":3,"item":{"@type":"WebSite","name":"百品电台","description":"轻量化在线客制化电台，支持批量导入电台源。","url":"https://radio.baipon.com"}},{"@type":"ListItem","position":4,"item":{"@type":"WebSite","name":"全球大学申请要求聚合","description":"根据各大排名综合的全球各大学的申请要求列表，支持以排名、学科排名、入学要求等检索。","url":"https://ulist.baipon.com"}},{"@type":"ListItem","position":5,"item":{"@type":"WebSite","name":"知识花园","description":"使用AI Agent自动整理日常想法及知识点，生成思维导图和PPT。","url":"https://kg.baipon.com"}},{"@type":"ListItem","position":6,"item":{"@type":"WebSite","name":"都市天际线2 模组","description":"由我制作的都市天际线2的模组。","url":"https://mods.paradoxplaza.com/authors/baipin"}}]}}</script>
+    <link rel="stylesheet" href="/language-picker.css">
 </head>
 <body class="mdui-theme-auto" data-page="home">
 
@@ -418,7 +435,7 @@
         <mdui-list id="drawer-list">
             <mdui-list-item icon="home" href="#" data-i18n="nav_home">首页</mdui-list-item>
             <mdui-list-item icon="auto_stories" href="https://baipin.pw" data-i18n="nav_blog">博客</mdui-list-item>
-            <mdui-list-item icon="terminal" href="projects.html" data-i18n="nav_projects">项目</mdui-list-item>
+            <mdui-list-item icon="terminal" href="/projects.html" data-i18n="nav_projects">项目</mdui-list-item>
             <mdui-list-item icon="account_circle" href="https://baipin.pw/about" data-i18n="nav_about">关于</mdui-list-item>
         </mdui-list>
     </mdui-navigation-drawer>
@@ -429,18 +446,26 @@
         <div class="nav-links-container">
             <mdui-button variant="text" href="#"><mdui-icon slot="icon" name="home"></mdui-icon><span data-i18n="nav_home">首页</span></mdui-button>
             <mdui-button variant="text" href="https://baipin.pw"><mdui-icon slot="icon" name="auto_stories"></mdui-icon><span data-i18n="nav_blog">博客</span></mdui-button>
-            <mdui-button variant="text" href="projects.html"><mdui-icon slot="icon" name="terminal"></mdui-icon><span data-i18n="nav_projects">项目</span></mdui-button>
+            <mdui-button variant="text" href="/projects.html"><mdui-icon slot="icon" name="terminal"></mdui-icon><span data-i18n="nav_projects">项目</span></mdui-button>
             <mdui-button variant="text" href="https://baipin.pw/about"><mdui-icon slot="icon" name="account_circle"></mdui-icon><span data-i18n="nav_about">关于</span></mdui-button>
         </div>
 
         <div style="flex-grow: 1"></div>
 
-        <mdui-button-icon id="theme-toggle" icon="light_mode" data-i18n-label="theme"></mdui-button-icon>
-        <mdui-dropdown id="language-dropdown" placement="bottom-end">
-            <mdui-button-icon slot="trigger" icon="translate" id="lang-btn" data-i18n-label="language" aria-label="选择语言"></mdui-button-icon>
-            <mdui-menu id="language-menu" selects="single" style="max-height: min(70vh, 420px); overflow-y: auto;"></mdui-menu>
-        </mdui-dropdown>
-        <mdui-button-icon icon="menu" data-i18n-label="menu" class="mobile-menu-btn" onclick="document.getElementById('drawer').open = true"></mdui-button-icon>
+        <mdui-button-icon id="theme-toggle" icon="light_mode" data-i18n-label="theme" title="切换主题" aria-label="切换主题"></mdui-button-icon>
+        <details class="language-picker">
+            <summary aria-label="选择语言" title="选择语言"><mdui-icon name="translate"></mdui-icon></summary>
+            <nav class="language-options" aria-label="选择语言">
+                <a href="/" lang="zh-CN" hreflang="zh-CN" aria-current="page">简体中文</a>
+                <a href="/en/" lang="en" hreflang="en">English</a>
+                <a href="/zh-TW/" lang="zh-TW" hreflang="zh-TW">繁體中文-國語</a>
+                <a href="/yue-HK/" lang="yue-HK" hreflang="zh-HK">繁體中文-廣東話</a>
+                <a href="/id/" lang="id" hreflang="id">Bahasa Indonesia</a>
+                <a href="/ja/" lang="ja" hreflang="ja">日本語</a>
+                <a href="/ko/" lang="ko" hreflang="ko">한국어</a>
+            </nav>
+        </details>
+        <mdui-button-icon icon="menu" data-i18n-label="menu" class="mobile-menu-btn" onclick="document.getElementById('drawer').open = true" title="菜单" aria-label="菜单"></mdui-button-icon>
     </header>
 
     <section class="hero-section">
@@ -466,29 +491,118 @@
                 <mdui-button-icon id="project-scroll-next" data-i18n-label="scroll_next" icon="arrow_forward" title="向右浏览" aria-label="向右浏览"></mdui-button-icon>
             </div>
         </div>
-        <div class="project-showcase-track" id="homepage-projects-track"></div>
+        <div class="project-showcase-track" id="homepage-projects-track">
+            <a class="project-showcase-card" href="https://baipin.pw" target="_blank" rel="noopener noreferrer" aria-label="百品博客">
+                <div class="project-showcase-image" style="background-image: url('/img/blog.jpg'); background-position: center;">
+                    <span class="project-showcase-icon"><mdui-icon name="book_ribbon"></mdui-icon></span>
+                </div>
+                <div class="project-showcase-content">
+                    <h3 data-project-title>百品博客</h3>
+                    <p data-project-description>站长的个人博客。</p>
+                    <span class="project-showcase-link">访问项目 <mdui-icon name="arrow_forward" style="font-size: 18px;"></mdui-icon></span>
+                </div>
+            </a>
+            <a class="project-showcase-card" href="https://123.baipon.com" target="_blank" rel="noopener noreferrer" aria-label="百品导航">
+                <div class="project-showcase-image" style="background-image: url('/img/navi.jpg'); background-position: center;">
+                    <span class="project-showcase-icon"><mdui-icon name="assistant_navigation"></mdui-icon></span>
+                </div>
+                <div class="project-showcase-content">
+                    <h3 data-project-title>百品导航</h3>
+                    <p data-project-description>简洁的客制化上网首页。包含RSS订阅、自定义书签、自定义搜索引擎、自定义背景、夜间模式。同时支持导入导出所有自定义设置。</p>
+                    <span class="project-showcase-link">访问项目 <mdui-icon name="arrow_forward" style="font-size: 18px;"></mdui-icon></span>
+                </div>
+            </a>
+            <a class="project-showcase-card" href="https://radio.baipon.com" target="_blank" rel="noopener noreferrer" aria-label="百品电台">
+                <div class="project-showcase-image" style="background-image: url('/img/radio.jpg'); background-position: left center;">
+                    <span class="project-showcase-icon"><mdui-icon name="radio"></mdui-icon></span>
+                </div>
+                <div class="project-showcase-content">
+                    <h3 data-project-title>百品电台</h3>
+                    <p data-project-description>轻量化在线客制化电台，支持批量导入电台源。</p>
+                    <span class="project-showcase-link">访问项目 <mdui-icon name="arrow_forward" style="font-size: 18px;"></mdui-icon></span>
+                </div>
+            </a>
+            <a class="project-showcase-card" href="https://ulist.baipon.com" target="_blank" rel="noopener noreferrer" aria-label="全球大学申请要求聚合">
+                <div class="project-showcase-image" style="background-image: url('/img/ulist.jpg'); background-position: left center;">
+                    <span class="project-showcase-icon"><mdui-icon name="list"></mdui-icon></span>
+                </div>
+                <div class="project-showcase-content">
+                    <h3 data-project-title>全球大学申请要求聚合</h3>
+                    <p data-project-description>根据各大排名综合的全球各大学的申请要求列表，支持以排名、学科排名、入学要求等检索。</p>
+                    <span class="project-showcase-link">访问项目 <mdui-icon name="arrow_forward" style="font-size: 18px;"></mdui-icon></span>
+                </div>
+            </a>
+            <a class="project-showcase-card" href="https://kg.baipon.com" target="_blank" rel="noopener noreferrer" aria-label="知识花园">
+                <div class="project-showcase-image" style="background-image: url('/img/kg.jpg'); background-position: right center;">
+                    <span class="project-showcase-icon"><mdui-icon name="local_florist"></mdui-icon></span>
+                </div>
+                <div class="project-showcase-content">
+                    <h3 data-project-title>知识花园</h3>
+                    <p data-project-description>使用AI Agent自动整理日常想法及知识点，生成思维导图和PPT。</p>
+                    <span class="project-showcase-link">访问项目 <mdui-icon name="arrow_forward" style="font-size: 18px;"></mdui-icon></span>
+                </div>
+            </a>
+            <a class="project-showcase-card" href="https://mods.paradoxplaza.com/authors/baipin" target="_blank" rel="noopener noreferrer" aria-label="都市天际线2 模组">
+                <div class="project-showcase-image" style="background-image: url('/img/mods.jpg'); background-position: center bottom;">
+                    <span class="project-showcase-icon"><mdui-icon name="add_to_photos"></mdui-icon></span>
+                </div>
+                <div class="project-showcase-content">
+                    <h3 data-project-title>都市天际线2 模组</h3>
+                    <p data-project-description>由我制作的都市天际线2的模组。</p>
+                    <span class="project-showcase-link">访问项目 <mdui-icon name="arrow_forward" style="font-size: 18px;"></mdui-icon></span>
+                </div>
+            </a>
+            <div class="project-showcase-card is-inactive" aria-disabled="true" aria-label="百品论坛">
+                <div class="project-showcase-image" style="background-image: url('/home.jpg'); background-position: center top;">
+                    <span class="project-showcase-icon"><mdui-icon name="forum"></mdui-icon></span>
+                </div>
+                <div class="project-showcase-content">
+                    <h3 data-project-title>百品论坛</h3>
+                    <p data-project-description>该项目已于2018年停止。</p>
+                    <span class="project-showcase-link">项目已停止 <mdui-icon name="block" style="font-size: 18px;"></mdui-icon></span>
+                </div>
+            </div>
+            <div class="project-showcase-card is-inactive" aria-disabled="true" aria-label="百品网络电视">
+                <div class="project-showcase-image" style="background-image: url('/home.jpg'); background-position: center 25%;">
+                    <span class="project-showcase-icon"><mdui-icon name="live_tv"></mdui-icon></span>
+                </div>
+                <div class="project-showcase-content">
+                    <h3 data-project-title>百品网络电视</h3>
+                    <p data-project-description>该项目已于2026年4月21日正式停止。</p>
+                    <span class="project-showcase-link">项目已停止 <mdui-icon name="block" style="font-size: 18px;"></mdui-icon></span>
+                </div>
+            </div>
+            <div class="project-showcase-card is-inactive" aria-disabled="true" aria-label="百品MC助手">
+                <div class="project-showcase-image" style="background-image: url('/home.jpg'); background-position: center 75%;">
+                    <span class="project-showcase-icon"><mdui-icon name="sports_esports"></mdui-icon></span>
+                </div>
+                <div class="project-showcase-content">
+                    <h3 data-project-title>百品MC助手</h3>
+                    <p data-project-description>我的世界（Minecraft）资讯站，该项目已于2018年终止。</p>
+                    <span class="project-showcase-link">项目已停止 <mdui-icon name="block" style="font-size: 18px;"></mdui-icon></span>
+                </div>
+            </div>
+        </div>
     </section>
 
     <div class="floating-container">
         <main class="main-card">
             <h1 style="font-size: 2.5rem; margin: 0 0 20px 0; font-weight: 800; line-height: 1.2;" data-i18n="hero_title">我欲穿花寻路，直入白云深处。</h1>
-            <p style="font-size: 1.1rem; line-height: 1.8; margin-bottom: 32px;" data-i18n="hero_desc">
-                欢迎造访百品入口网站。
-            </p>
+            <p style="font-size: 1.1rem; line-height: 1.8; margin-bottom: 32px;" data-i18n="hero_desc">欢迎造访百品入口网站。</p>
 
             <div style="display: flex; gap: 12px; flex-wrap: wrap;">
                 <mdui-button variant="filled" href="https://baipin.pw" data-i18n="enter_blog">进入博客</mdui-button>
-                <mdui-button variant="filled" href="projects.html" data-i18n="projects">查看项目</mdui-button>
-                <mdui-button variant="outlined" href="https://baipin.pw/about" data-i18n="nav_about">关于我</mdui-button>
+                <mdui-button variant="filled" href="/projects.html" data-i18n="projects">查看项目</mdui-button>
+                <mdui-button variant="outlined" href="https://baipin.pw/about" data-i18n="nav_about">关于</mdui-button>
             </div>
 
             <mdui-divider style="margin: 40px 0;"></mdui-divider>
 
             <h3 style="display: flex; align-items: center; gap: 10px; margin-bottom: 24px;">
-                <mdui-icon name="rss_feed" style="color: #f26522 !important;"></mdui-icon> 
+                <mdui-icon name="rss_feed" style="color: #f26522 !important;"></mdui-icon>
                 <span data-i18n="news_title">最新文章</span>
             </h3>
-            <div id="rss-feed-container">
+            <div id="rss-feed-container" data-error="文章加载失败">
                 <div style="padding: 20px; text-align: center;"><mdui-circular-progress></mdui-circular-progress></div>
             </div>
         </main>
@@ -518,15 +632,13 @@
         </div>
     </footer>
 
-    <script src="i18n.js"></script>
-    <script src="homepage-projects.js"></script>
     <script>
         const themeToggle = document.getElementById('theme-toggle');
         const html = document.documentElement;
         const drawer = document.getElementById('drawer');
 
         function updateIcon() {
-            const isDark = html.classList.contains('mdui-theme-dark') || 
+            const isDark = html.classList.contains('mdui-theme-dark') ||
                           (html.classList.contains('mdui-theme-auto') && window.matchMedia('(prefers-color-scheme: dark)').matches);
             themeToggle.icon = isDark ? 'dark_mode' : 'light_mode';
         }
@@ -541,7 +653,7 @@
         }
 
         themeToggle.addEventListener('click', () => {
-            const isCurrentlyDark = html.classList.contains('mdui-theme-dark') || 
+            const isCurrentlyDark = html.classList.contains('mdui-theme-dark') ||
                                    (html.classList.contains('mdui-theme-auto') && window.matchMedia('(prefers-color-scheme: dark)').matches);
             const nextTheme = isCurrentlyDark ? 'light' : 'dark';
             applyTheme(nextTheme);
@@ -550,37 +662,6 @@
 
         document.getElementById('drawer-list').addEventListener('click', () => { drawer.open = false; });
 
-        const i18n = window.BAIPIN_I18N;
-
-
-        function renderHomepageProjects() {
-            const track = document.getElementById('homepage-projects-track');
-            const projectLang = i18n.language === 'zh-CN' ? 'zh' : i18n.language;
-            track.innerHTML = window.BAIPIN_HOME_PROJECTS.map((project) => {
-                const title = project.title[projectLang] ?? i18n.t(`p${project.i18nKey}_title`);
-                const description = project.description[projectLang] ?? i18n.t(`p${project.i18nKey}_desc`);
-                const isActive = project.status !== 'inactive';
-                const href = isActive ? project.url : '#';
-                const target = isActive ? ' target="_blank" rel="noopener noreferrer"' : '';
-                const statusKey = isActive ? 'project_visit' : 'project_unavailable';
-                return `
-                    <a class="project-showcase-card${isActive ? '' : ' is-inactive'}" href="${href}"${target} aria-label="${title}">
-                        <div class="project-showcase-image" style="background-image: url('${project.image}'); background-position: ${project.imagePosition};">
-                            <span class="project-showcase-icon"><mdui-icon name="${project.icon}"></mdui-icon></span>
-                        </div>
-                        <div class="project-showcase-content">
-                            <h3 data-project-title>${title}</h3>
-                            <p data-project-description>${description}</p>
-                            <span class="project-showcase-link" data-project-status>
-                                ${i18n.t(statusKey)} <mdui-icon name="${isActive ? 'arrow_forward' : 'block'}" style="font-size: 18px;"></mdui-icon>
-                            </span>
-                        </div>
-                    </a>
-                `;
-            }).join('');
-        }
-
-        document.addEventListener('languagechange', renderHomepageProjects);
 
         document.getElementById('project-scroll-prev').addEventListener('click', () => {
             document.getElementById('homepage-projects-track').scrollBy({ left: -340, behavior: 'smooth' });
@@ -600,20 +681,19 @@
                     el.className = 'rss-item';
                     el.href = item.link;
                     el.target = '_blank';
-                    el.innerHTML = `<div style="font-weight: 700;">${item.title}</div><div style="font-size: 0.8rem; color: #999; margin-top: 4px;">${new Date(item.pubDate).toLocaleDateString()}</div>`;
+                    el.innerHTML = `<div style="font-weight: 700;">${item.title}</div><div style="font-size: 0.8rem; color: #999; margin-top: 4px;">${new Date(item.pubDate).toLocaleDateString(document.documentElement.lang)}</div>`;
                     container.appendChild(el);
                 });
             } catch (e) {
                 const error = document.createElement('p');
                 error.dataset.i18n = 'feed_error';
-                error.textContent = i18n.t('feed_error');
+                error.textContent = document.getElementById('rss-feed-container').dataset.error;
                 document.getElementById('rss-feed-container').replaceChildren(error);
             }
         }
 
         const savedTheme = localStorage.getItem('theme') || 'auto';
         applyTheme(savedTheme);
-        renderHomepageProjects();
         fetchRSS();
 
         window.matchMedia('(prefers-color-scheme: dark)').addEventListener('change', () => {

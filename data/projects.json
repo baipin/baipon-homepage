@@ -1,0 +1,74 @@
+[
+  {
+    "i18nKey": 1,
+    "url": "https://baipin.pw",
+    "icon": "book_ribbon",
+    "image": "img/blog.jpg",
+    "imagePosition": "center",
+    "status": "active"
+  },
+  {
+    "i18nKey": 2,
+    "url": "https://123.baipon.com",
+    "icon": "assistant_navigation",
+    "image": "img/navi.jpg",
+    "imagePosition": "center",
+    "status": "active"
+  },
+  {
+    "i18nKey": 3,
+    "url": "https://radio.baipon.com",
+    "icon": "radio",
+    "image": "img/radio.jpg",
+    "imagePosition": "left center",
+    "status": "active"
+  },
+  {
+    "i18nKey": 9,
+    "url": "https://ulist.baipon.com",
+    "icon": "list",
+    "image": "img/ulist.jpg",
+    "imagePosition": "left center",
+    "status": "active"
+  },
+  {
+    "i18nKey": 4,
+    "url": "https://kg.baipon.com",
+    "icon": "local_florist",
+    "image": "img/kg.jpg",
+    "imagePosition": "right center",
+    "status": "active"
+  },
+  {
+    "i18nKey": 8,
+    "url": "https://mods.paradoxplaza.com/authors/baipin",
+    "icon": "add_to_photos",
+    "image": "img/mods.jpg",
+    "imagePosition": "center bottom",
+    "status": "active"
+  },
+  {
+    "i18nKey": 5,
+    "url": "https://bbs.baipin.pw",
+    "icon": "forum",
+    "image": "home.jpg",
+    "imagePosition": "center top",
+    "status": "inactive"
+  },
+  {
+    "i18nKey": 6,
+    "url": "https://tv.baipin.pw",
+    "icon": "live_tv",
+    "image": "home.jpg",
+    "imagePosition": "center 25%",
+    "status": "inactive"
+  },
+  {
+    "i18nKey": 7,
+    "url": "#",
+    "icon": "sports_esports",
+    "image": "home.jpg",
+    "imagePosition": "center 75%",
+    "status": "inactive"
+  }
+]
