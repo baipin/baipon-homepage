@@ -159,7 +159,7 @@
     <meta property="og:description" content="Explore current and past Baipin projects">
     <meta property="og:url" content="https://baipon.com/en/projects.html">
     <meta property="og:image" content="https://baipon.com/home.jpg">
-    <script type="application/ld+json">{"@context":"https://schema.org","@type":"CollectionPage","name":"Projects - Baipin","description":"Explore current and past Baipin projects","url":"https://baipon.com/en/projects.html","inLanguage":"en","mainEntity":{"@type":"ItemList","itemListElement":[{"@type":"ListItem","position":1,"item":{"@type":"WebSite","name":"Baipin Blog","description":"The personal blog of the site owner.","url":"https://baipin.pw"}},{"@type":"ListItem","position":2,"item":{"@type":"WebSite","name":"Baipin Navigation","description":"A concise customized homepage. Features RSS, custom bookmarks, search engines, backgrounds, and dark mode. Supports full settings export/import.","url":"https://123.baipon.com"}},{"@type":"ListItem","position":3,"item":{"@type":"WebSite","name":"Baipin Radio","description":"Lightweight online customized radio, supports batch importing station sources.","url":"https://radio.baipon.com"}},{"@type":"ListItem","position":4,"item":{"@type":"WebSite","name":"Global Universities Application Requirements List","description":"A comprehensive list of application requirements for universities worldwide, with search by overall rankings, subject rankings, admission requirements and more.","url":"https://ulist.baipon.com"}},{"@type":"ListItem","position":5,"item":{"@type":"WebSite","name":"Knowledge Garden","description":"An AI-powered knowledge garden for organizing ideas and generating mind maps and presentations.","url":"https://kg.baipon.com"}},{"@type":"ListItem","position":6,"item":{"@type":"WebSite","name":"Cities: Skylines II Mods","description":"List of Cities: Skylines II mods created by me","url":"https://mods.paradoxplaza.com/authors/baipin"}}]}}</script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"CollectionPage","name":"Projects - Baipin","description":"Explore current and past Baipin projects","url":"https://baipon.com/en/projects.html","inLanguage":"en","mainEntity":{"@type":"ItemList","itemListElement":[{"@type":"ListItem","position":1,"item":{"@type":"WebSite","name":"Baipin Blog","description":"The personal blog of the site owner.","url":"https://baipin.pw"}},{"@type":"ListItem","position":2,"item":{"@type":"WebSite","name":"Baipin Navigation","description":"A concise customized homepage. Features RSS, custom bookmarks, search engines, backgrounds, and dark mode. Supports full settings export/import.","url":"https://123.baipon.com"}},{"@type":"ListItem","position":3,"item":{"@type":"WebSite","name":"Baipin Radio","description":"Lightweight online customized radio, supports batch importing station sources.","url":"https://radio.baipon.com"}},{"@type":"ListItem","position":4,"item":{"@type":"WebSite","name":"BaiGlass","description":"A WordPress theme combining Material Design with liquid glass styling.","url":"https://baipin.pw/projects/baiglass.html"}},{"@type":"ListItem","position":5,"item":{"@type":"WebSite","name":"Global Universities Application Requirements List","description":"A comprehensive list of application requirements for universities worldwide, with search by overall rankings, subject rankings, admission requirements and more.","url":"https://ulist.baipon.com"}},{"@type":"ListItem","position":6,"item":{"@type":"WebSite","name":"Knowledge Garden","description":"An AI-powered knowledge garden for organizing ideas and generating mind maps and presentations.","url":"https://kg.baipon.com"}},{"@type":"ListItem","position":7,"item":{"@type":"WebSite","name":"Cities: Skylines II Mods","description":"List of Cities: Skylines II mods created by me","url":"https://mods.paradoxplaza.com/authors/baipin"}}]}}</script>
     <link rel="stylesheet" href="/language-picker.css">
 </head>
 <body class="mdui-theme-auto" data-page="projects">
@@ -187,18 +187,27 @@
         <div style="flex-grow: 1"></div>
 
         <mdui-button-icon id="theme-toggle" icon="light_mode" data-i18n-label="theme" title="Toggle theme" aria-label="Toggle theme"></mdui-button-icon>
-        <details class="language-picker">
-            <summary aria-label="Select language" title="Select language"><mdui-icon name="translate"></mdui-icon></summary>
-            <nav class="language-options" aria-label="Select language">
-                <a href="/projects.html" lang="zh-CN" hreflang="zh-CN">简体中文</a>
-                <a href="/en/projects.html" lang="en" hreflang="en" aria-current="page">English</a>
-                <a href="/zh-TW/projects.html" lang="zh-TW" hreflang="zh-TW">繁體中文-國語</a>
-                <a href="/yue-HK/projects.html" lang="yue-HK" hreflang="zh-HK">繁體中文-廣東話</a>
-                <a href="/id/projects.html" lang="id" hreflang="id">Bahasa Indonesia</a>
-                <a href="/ja/projects.html" lang="ja" hreflang="ja">日本語</a>
-                <a href="/ko/projects.html" lang="ko" hreflang="ko">한국어</a>
-            </nav>
-        </details>
+        <mdui-dropdown class="language-picker" placement="bottom-end">
+            <mdui-button-icon slot="trigger" icon="translate" aria-label="Select language" title="Select language"></mdui-button-icon>
+            <mdui-menu class="language-options" selects="single" value="en" aria-label="Select language">
+                <mdui-menu-item href="/projects.html" lang="zh-CN" hreflang="zh-CN" value="zh-CN">简体中文</mdui-menu-item>
+                <mdui-menu-item href="/en/projects.html" lang="en" hreflang="en" value="en" aria-current="page">English</mdui-menu-item>
+                <mdui-menu-item href="/zh-TW/projects.html" lang="zh-TW" hreflang="zh-TW" value="zh-TW">繁體中文-國語</mdui-menu-item>
+                <mdui-menu-item href="/yue-HK/projects.html" lang="yue-HK" hreflang="zh-HK" value="yue-HK">繁體中文-廣東話</mdui-menu-item>
+                <mdui-menu-item href="/id/projects.html" lang="id" hreflang="id" value="id">Bahasa Indonesia</mdui-menu-item>
+                <mdui-menu-item href="/ja/projects.html" lang="ja" hreflang="ja" value="ja">日本語</mdui-menu-item>
+                <mdui-menu-item href="/ko/projects.html" lang="ko" hreflang="ko" value="ko">한국어</mdui-menu-item>
+            </mdui-menu>
+        </mdui-dropdown>
+        <noscript><nav class="language-fallback" aria-label="Select language">
+            <a href="/projects.html" lang="zh-CN" hreflang="zh-CN">简体中文</a>
+            <a href="/en/projects.html" lang="en" hreflang="en">English</a>
+            <a href="/zh-TW/projects.html" lang="zh-TW" hreflang="zh-TW">繁體中文-國語</a>
+            <a href="/yue-HK/projects.html" lang="yue-HK" hreflang="zh-HK">繁體中文-廣東話</a>
+            <a href="/id/projects.html" lang="id" hreflang="id">Bahasa Indonesia</a>
+            <a href="/ja/projects.html" lang="ja" hreflang="ja">日本語</a>
+            <a href="/ko/projects.html" lang="ko" hreflang="ko">한국어</a>
+        </nav></noscript>
         <mdui-button-icon icon="menu" data-i18n-label="menu" class="mobile-menu-btn" onclick="document.getElementById('drawer').open = true" title="Menu" aria-label="Menu"></mdui-button-icon>
     </header>
 
@@ -227,6 +236,14 @@
                 <div class="project-text">
                     <h4 data-i18n="p3_title">Baipin Radio</h4>
                     <p data-i18n="p3_desc">Lightweight online customized radio, supports batch importing station sources.</p>
+                </div>
+            </a>
+
+            <a href="https://baipin.pw/projects/baiglass.html" class="project-link-item">
+                <div class="project-icon"><mdui-icon name="web"></mdui-icon></div>
+                <div class="project-text">
+                    <h4 data-i18n="p10_title">BaiGlass</h4>
+                    <p data-i18n="p10_desc">A WordPress theme combining Material Design with liquid glass styling.</p>
                 </div>
             </a>
 

@@ -24,6 +24,14 @@
     "status": "active"
   },
   {
+    "i18nKey": 10,
+    "url": "https://baipin.pw/projects/baiglass.html",
+    "icon": "web",
+    "image": "img/baiglass.jpeg",
+    "imagePosition": "left center",
+    "status": "active"
+  },
+  {
     "i18nKey": 9,
     "url": "https://ulist.baipon.com",
     "icon": "list",

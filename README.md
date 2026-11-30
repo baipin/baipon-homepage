@@ -24,3 +24,5 @@ node scripts/verify-localized.cjs
 每个页面包含独立 canonical、完整互相对应的 hreflang（含 x-default）、本地化标题、描述、Open Graph 及项目结构化数据。廣東話页面的 HTML lang 为 yue-HK，搜索引擎的 hreflang 使用 zh-HK，以符合其语言代码要求。
 
 本地预览请从仓库根目录启动 HTTP 服务，例如 python -m http.server 8000，再打开 http://localhost:8000/。不要直接使用 file:// 打开页面。
+
+语言选择使用 MDUI 2 的 Material Design 下拉菜单与单选菜单项，当前语言以勾选状态标记。各项保留独立语言页面链接；禁用 JavaScript 时显示普通语言链接作为后备。

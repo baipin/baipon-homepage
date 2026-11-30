@@ -75,7 +75,9 @@
       "home_title": "百品 - 入口网站",
       "projects_title": "项目 - 百品",
       "p9_title": "全球大学申请要求聚合",
-      "p9_desc": "根据各大排名综合的全球各大学的申请要求列表，支持以排名、学科排名、入学要求等检索。"
+      "p9_desc": "根据各大排名综合的全球各大学的申请要求列表，支持以排名、学科排名、入学要求等检索。",
+      "p10_title": "BaiGlass",
+      "p10_desc": "结合 Material Design 与液态玻璃风格的 WordPress 主题。"
     },
     "en": {
       "nav_home": "Home",
@@ -121,7 +123,9 @@
       "home_title": "Baipin - Portal",
       "projects_title": "Projects - Baipin",
       "p9_title": "Global Universities Application Requirements List",
-      "p9_desc": "A comprehensive list of application requirements for universities worldwide, with search by overall rankings, subject rankings, admission requirements and more."
+      "p9_desc": "A comprehensive list of application requirements for universities worldwide, with search by overall rankings, subject rankings, admission requirements and more.",
+      "p10_title": "BaiGlass",
+      "p10_desc": "A WordPress theme combining Material Design with liquid glass styling."
     },
     "zh-TW": {
       "nav_home": "首頁",
@@ -167,7 +171,9 @@
       "p8_title": "Cities: Skylines II 模組",
       "p8_desc": "由我製作的 Cities: Skylines II 模組。",
       "p9_title": "全球大學申請要求彙整",
-      "p9_desc": "彙整各大排名中全球大學的申請要求，支援依綜合排名、學科排名、入學要求等條件搜尋。"
+      "p9_desc": "彙整各大排名中全球大學的申請要求，支援依綜合排名、學科排名、入學要求等條件搜尋。",
+      "p10_title": "BaiGlass",
+      "p10_desc": "結合 Material Design 與液態玻璃風格的 WordPress 佈景主題。"
     },
     "yue-HK": {
       "nav_home": "主頁",
@@ -213,7 +219,9 @@
       "p8_title": "Cities: Skylines II 模組",
       "p8_desc": "我整嘅 Cities: Skylines II 模組。",
       "p9_title": "全球大學申請要求整合",
-      "p9_desc": "整理各大排名入面全球大學嘅申請要求，可以按綜合排名、學科排名、入學要求等條件搵資料。"
+      "p9_desc": "整理各大排名入面全球大學嘅申請要求，可以按綜合排名、學科排名、入學要求等條件搵資料。",
+      "p10_title": "BaiGlass",
+      "p10_desc": "結合 Material Design 同液態玻璃風格嘅 WordPress 佈景主題。"
     },
     "id": {
       "nav_home": "Beranda",
@@ -259,7 +267,9 @@
       "p8_title": "Mod Cities: Skylines II",
       "p8_desc": "Mod Cities: Skylines II buatan saya.",
       "p9_title": "Daftar Persyaratan Pendaftaran Universitas Global",
-      "p9_desc": "Daftar persyaratan pendaftaran universitas di seluruh dunia yang dihimpun dari berbagai pemeringkatan, dengan pencarian berdasarkan peringkat keseluruhan, peringkat bidang studi, persyaratan masuk, dan lainnya."
+      "p9_desc": "Daftar persyaratan pendaftaran universitas di seluruh dunia yang dihimpun dari berbagai pemeringkatan, dengan pencarian berdasarkan peringkat keseluruhan, peringkat bidang studi, persyaratan masuk, dan lainnya.",
+      "p10_title": "BaiGlass",
+      "p10_desc": "Tema WordPress yang memadukan Material Design dengan gaya kaca cair."
     },
     "ja": {
       "nav_home": "ホーム",
@@ -305,7 +315,9 @@
       "p8_title": "Cities: Skylines II MOD",
       "p8_desc": "私が制作した Cities: Skylines II の MOD。",
       "p9_title": "世界の大学出願要件一覧",
-      "p9_desc": "主要なランキングに基づいて世界各地の大学の出願要件をまとめた一覧。総合順位、分野別順位、入学要件などで検索できます。"
+      "p9_desc": "主要なランキングに基づいて世界各地の大学の出願要件をまとめた一覧。総合順位、分野別順位、入学要件などで検索できます。",
+      "p10_title": "BaiGlass",
+      "p10_desc": "Material Design とリキッドグラスのスタイルを組み合わせた WordPress テーマ。"
     },
     "ko": {
       "nav_home": "홈",
@@ -351,7 +363,9 @@
       "p8_title": "시티즈: 스카이라인 II 모드",
       "p8_desc": "제가 제작한 시티즈: 스카이라인 II 모드입니다.",
       "p9_title": "세계 대학 지원 요건 모음",
-      "p9_desc": "주요 대학 순위를 바탕으로 전 세계 대학의 지원 요건을 정리한 목록입니다. 종합 순위, 전공별 순위, 입학 요건 등으로 검색할 수 있습니다."
+      "p9_desc": "주요 대학 순위를 바탕으로 전 세계 대학의 지원 요건을 정리한 목록입니다. 종합 순위, 전공별 순위, 입학 요건 등으로 검색할 수 있습니다.",
+      "p10_title": "BaiGlass",
+      "p10_desc": "Material Design과 리퀴드 글래스 스타일을 결합한 WordPress 테마입니다."
     }
   }
 }

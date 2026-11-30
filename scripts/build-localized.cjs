@@ -60,12 +60,15 @@ for (const {code:lang} of locales) {
         html = html.replaceAll('href="projects.html"', `href="${route(lang, 'projects')}"`);
         html = html.replaceAll('/index.html', route(lang,'home'));
         html = html.replace(/src="(?!https?:|\/)([^"]+)"/g, 'src="/$1"');
-        const picker = `<details class="language-picker">
-            <summary aria-label="${escape(t('language'))}" title="${escape(t('language'))}"><mdui-icon name="translate"></mdui-icon></summary>
-            <nav class="language-options" aria-label="${escape(t('language'))}">
-${locales.map(locale => `                <a href="${route(locale.code,page)}" lang="${locale.code}" hreflang="${locale.hreflang || locale.code}"${locale.code === lang ? ' aria-current="page"' : ''}>${escape(locale.label)}</a>`).join('\n')}
-            </nav>
-        </details>`;
+        const picker = `<mdui-dropdown class="language-picker" placement="bottom-end">
+            <mdui-button-icon slot="trigger" icon="translate" aria-label="${escape(t('language'))}" title="${escape(t('language'))}"></mdui-button-icon>
+            <mdui-menu class="language-options" selects="single" value="${lang}" aria-label="${escape(t('language'))}">
+${locales.map(locale => `                <mdui-menu-item href="${route(locale.code,page)}" lang="${locale.code}" hreflang="${locale.hreflang || locale.code}" value="${locale.code}"${locale.code === lang ? ' aria-current="page"' : ''}>${escape(locale.label)}</mdui-menu-item>`).join('\n')}
+            </mdui-menu>
+        </mdui-dropdown>
+        <noscript><nav class="language-fallback" aria-label="${escape(t('language'))}">
+${locales.map(locale => `            <a href="${route(locale.code,page)}" lang="${locale.code}" hreflang="${locale.hreflang || locale.code}">${escape(locale.label)}</a>`).join('\n')}
+        </nav></noscript>`;
         html = html.replace('<!-- LANGUAGE_PICKER -->',picker);
         html = html.replace('<!-- HOME_PROJECTS -->', projects.map(project=>homeCard(lang,project)).join('\n'));
         html = html.replace('<!-- PROJECT_LIST -->',projects.map(project=>listCard(lang,project)).join('\n\n'));
